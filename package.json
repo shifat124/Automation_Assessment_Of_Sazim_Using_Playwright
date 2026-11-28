@@ -1,0 +1,22 @@
+{
+  "name": "automation_assessment_of_sazim_using_playwright",
+  "version": "1.0.0",
+  "description": "Automation assessment of Sazim of Teebay-Buggy application using Playwright",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/shifat124/Automation_Assessment_Of_Sazim_Using_Playwright.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/shifat124/Automation_Assessment_Of_Sazim_Using_Playwright/issues"
+  },
+  "homepage": "https://github.com/shifat124/Automation_Assessment_Of_Sazim_Using_Playwright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.11"
+  }
+}
