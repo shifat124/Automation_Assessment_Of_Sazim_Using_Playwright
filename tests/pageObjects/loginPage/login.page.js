@@ -1,4 +1,5 @@
 import TestConfig from '../../../testConfig';
+import LoginData from '../../../tests/data/loginData/login.data.json';
 class LoginPage {
     constructor(page) {
         this.page = page;
@@ -35,7 +36,7 @@ class LoginPage {
         await this.signInButton.click();
         const invalidEmailMessageText = await this.emptyFieldEmailErrorMessage.textContent();
         console.log('invalidEmailMessageText', invalidEmailMessageText);
-        if (invalidEmailMessageText === "Please enter a valid email address") {
+        if (invalidEmailMessageText === LoginData.invalid_email_error_message) {
             return true;
         }
         else {

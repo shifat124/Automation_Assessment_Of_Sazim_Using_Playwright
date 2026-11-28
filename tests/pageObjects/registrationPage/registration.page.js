@@ -30,7 +30,6 @@ class Registration {
         await this.userPasswordField.fill(randomPassword);
         await this.userConfirmPasswordField.fill(randomPassword);
         await this.signUpButton.click();
-        await this.page.waitForTimeout(5000);
         await this.signInLink.click();
         await loginPageObject.userEmailField.fill(randomEmail);
         await loginPageObject.userPasswordField.fill(randomPassword);
