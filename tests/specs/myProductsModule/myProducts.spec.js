@@ -29,4 +29,19 @@ test.describe('My Products Functionality', () => {
         const actual = await addProductsPageObject.productInformationDetailsPage();
         expect(actual).toBe(true);
     });
+    test('TC_11 - Validate updating the product informations', async ({ page }) => {
+        const addProductsPageObject = new AddProductsPage(page);
+        await addProductsPageObject.addProduct(MyProductsData.title, MyProductsData.description, MyProductsData.price, MyProductsData.rent);
+        await addProductsPageObject.updateProductInformation(MyProductsData.updated_title, MyProductsData.updated_description, MyProductsData.updated_price, MyProductsData.updated_rent);
+        const myProductsPageObject = new MyProductsPage(page);
+        const actual = await myProductsPageObject.updatedProductInformationValidation();
+        expect(actual).toBe(true);
+    });
+    test('TC_12 - Validate deleting the product', async ({ page }) => {
+        const addProductsPageObject = new AddProductsPage(page);
+        await addProductsPageObject.addProduct(MyProductsData.title, MyProductsData.description, MyProductsData.price, MyProductsData.rent);
+        const myProductsPageObject = new MyProductsPage(page);
+        const actual = await myProductsPageObject.deleteProduct();
+        await expect(myProductsPageObject.createdProductTitle).not.toBeVisible();
+    });
 });
