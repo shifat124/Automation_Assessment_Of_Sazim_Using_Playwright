@@ -1,0 +1,9 @@
+{
+    "title": "Bat",
+    "categories": "Sporting Goods",
+    "description": "Bat for cricket game",
+    "price": "1000",
+    "rent": "100",
+    "frequency_list": "hourly",
+    "frequency_details": "Hourly"
+}
