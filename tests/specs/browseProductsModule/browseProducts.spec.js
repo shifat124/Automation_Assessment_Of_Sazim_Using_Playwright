@@ -5,7 +5,7 @@ import BrowseProductsPage from '../../../tests/pageObjects/browseProductsPage/br
 import MyProductsPage from '../../../tests/pageObjects/myProductsPage/myProducts.page';
 import LoginData from '../../../tests/data/loginData/login.data.json' assert { type: 'json' };
 import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json' assert { type: 'json' };
-test.describe('My Products Functionality', () => {
+test.describe('Browse Products Functionality', () => {
     test.beforeEach(async ({ page }) => {
         const loginPageObject = new LoginPage(page);
         await loginPageObject.hitUrl();
