@@ -1,5 +1,5 @@
 import TestConfig from '../../../testConfig';
-import LoginData from '../../../tests/data/loginData/login.data.json';
+import LoginData from '../../../tests/data/loginData/login.data.json' assert { type: 'json' };
 class LoginPage {
     constructor(page) {
         this.page = page;

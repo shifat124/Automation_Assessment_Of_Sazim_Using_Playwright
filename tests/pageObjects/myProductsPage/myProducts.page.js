@@ -1,4 +1,4 @@
-import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json';
+import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json' assert { type: 'json' };
 class MyProducts {
     constructor(page) {
         this.page = page;

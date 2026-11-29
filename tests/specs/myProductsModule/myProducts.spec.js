@@ -2,8 +2,8 @@ import { test, expect } from '@playwright/test';
 import LoginPage from '../../../tests/pageObjects/loginPage/login.page';
 import AddProductsPage from '../../../tests/pageObjects/addProductsPage/addProducts.page';
 import MyProductsPage from '../../../tests/pageObjects/myProductsPage/myProducts.page';
-import LoginData from '../../../tests/data/loginData/login.data.json';
-import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json';
+import LoginData from '../../../tests/data/loginData/login.data.json' assert { type: 'json' };
+import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json' assert { type: 'json' };
 test.describe('My Products Functionality', () => {
     test.beforeEach(async ({ page }) => {
         const loginPageObject = new LoginPage(page);

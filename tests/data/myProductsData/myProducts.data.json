@@ -11,5 +11,7 @@
     "updated_description": "50 inch LED TV",
     "updated_price": "5000",
     "updated_rent": "500",
-    "updated_frequency_list": "weekly"
+    "updated_frequency_list": "weekly",
+    "negative_price": "-1000",
+    "negative_rent": "-100"
 }

@@ -1,7 +1,7 @@
 import MyProductsPage from '../../../tests/pageObjects/myProductsPage/myProducts.page';
 import LoginPage from '../../../tests/pageObjects/loginPage/login.page';
-import LoginData from '../../../tests/data/loginData/login.data.json';
-import AccountSettingsData from '../../../tests/data/accountSettingsData/accountSettings.data.json';
+import LoginData from '../../../tests/data/loginData/login.data.json' assert { type: 'json' };
+import AccountSettingsData from '../../../tests/data/accountSettingsData/accountSettings.data.json' assert { type: 'json' };
 import BasicUtils from '../../../tests/utils/basic.utils';
 class AccountSettings {
     constructor(page) {

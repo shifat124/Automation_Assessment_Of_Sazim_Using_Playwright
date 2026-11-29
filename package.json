@@ -1,9 +1,13 @@
 {
   "name": "automation_assessment_of_sazim_using_playwright",
+  "type": "module",
   "version": "1.0.0",
   "description": "Automation assessment of Sazim of Teebay-Buggy application using Playwright",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "runTests": "npx playwright test --project=chromium",
+    "test": "npm run runTests"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/shifat124/Automation_Assessment_Of_Sazim_Using_Playwright.git"

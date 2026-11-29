@@ -1,7 +1,7 @@
 import MyProductsPage from '../../../tests/pageObjects/myProductsPage/myProducts.page';
 import LoginPage from '../../../tests/pageObjects/loginPage/login.page';
-import LoginData from '../../../tests/data/loginData/login.data.json';
-import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json';
+import LoginData from '../../../tests/data/loginData/login.data.json' assert { type: 'json' };
+import MyProductsData from '../../../tests/data/myProductsData/myProducts.data.json' assert { type: 'json' };
 class AddProducts {
     constructor(page) {
         this.page = page;
@@ -19,6 +19,7 @@ class AddProducts {
         this.crossBtn = page.locator('.delete.icon');
         this.electronicsCategories = page.locator('//span[normalize-space()="Electronics"]');
         this.weeklyFrequencyOption = page.locator('//span[normalize-space()="Weekly"]');
+        this.emptyDescriptionErrorMessage = page.locator('//div[normalize-space()="Description cannot be empty"]');
     }
     async addProduct(title, description, price, rent) {
         const loginPageObject = new LoginPage(this.page);
@@ -74,6 +75,13 @@ class AddProducts {
         await this.rentBox.fill(rent);
         await this.frequencyBox.click();
         await this.weeklyFrequencyOption.click();
+        await this.addProductBtn.click();
+    }
+    async emptyFieldsValidation() {
+        const loginPageObject = new LoginPage(this.page);
+        await loginPageObject.login(LoginData.valid_email, LoginData.valid_password);
+        const myProductsPageObject = new MyProductsPage(this.page);
+        await myProductsPageObject.addProductBtn.click();
         await this.addProductBtn.click();
     }
 }
